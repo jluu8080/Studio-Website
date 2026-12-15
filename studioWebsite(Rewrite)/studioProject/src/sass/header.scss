@@ -1,0 +1,139 @@
+@use "variables" as *;
+
+header
+{
+    width: 100%;
+    background-color: $benColor;
+
+    nav
+    {
+        max-width: 1280px;
+        min-height: 80px;
+
+        display:flex;
+        align-items: center;
+        justify-content: space-between;
+
+        //Might move this to responsiveness
+        padding-left: 50px;
+        padding-right: 50px;
+
+        //Test Color
+        background-color: lightgreen;
+
+        .navLeft
+        {
+            //Test Color
+            background-color: lightblue;
+            
+            .studioLogo
+            {
+                background-color: lightsalmon;
+
+                //centering Test Text Purposes
+                display:flex;
+                align-items: center;
+                justify-content: center;
+
+                //Smaple Sizing
+                width: 200px;
+                height: 60px;
+
+            }
+        }
+
+        .navRight
+        {
+            max-width: 450px;
+
+            display:flex;
+            justify-content: space-between;
+
+            gap: 25px;
+
+            //Test Color
+            background-color: lightsalmon;
+
+            a 
+            {
+                color: white;
+                text-decoration: none;
+
+                &:hover
+                {
+                    text-decoration: underline;
+                }
+
+                // &:active
+                // {
+
+                // }
+            };
+        }
+    }
+}
+
+//Not needed
+@media (max-width: 1080px) 
+{
+    // header
+    // {
+    //     nav
+    //     {
+    //         flex-direction: column;
+        
+    //         .navRight
+    //         {
+
+    //         }
+
+    //         .navLeft
+    //         {
+
+    //         }
+    //     }
+    // }
+}
+
+@media (max-width: 768px)
+{
+    header
+    {
+        nav
+        {
+            flex-direction: column;
+            align-items: flex-start;
+
+            padding-top: 25px;
+
+            gap: 15px;
+
+            .navRight
+            {
+                // gap: 25px;
+            }
+
+            .navLeft
+            {
+
+            }
+        }
+    }
+}
+
+@media (max-width: 480px)
+{
+    header
+    {
+        nav
+        {
+            .navRight
+            {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-rows: repeat(2, auto);
+                gap: 20px;
+            }
+        }
+    }
+}

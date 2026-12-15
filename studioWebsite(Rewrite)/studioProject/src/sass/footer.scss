@@ -1,0 +1,256 @@
+@use "mixins" as *;
+@use "variables" as *;
+
+footer
+{
+    max-width: 1280px;
+    height: auto;
+    
+    display:flex;
+    justify-content: space-between;
+
+    background-color: $benColor;
+
+    //Accounts for screen-sizes: 1280px and bigger
+    //I might move this as a media query for 1280px and lower
+    padding-top: 25px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 25px;
+
+    //Change to max-width later
+    .footerLeft
+    {
+        // background-color: lightgoldenrodyellow;
+
+        //Need to change to max or min-width later
+        // width: 50%;
+
+        // height: 100%;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        // padding-left: 25px;
+        
+        .studioLogo
+        {
+            background-color: lightgreen;
+            width: 250px;
+            height: 150px;
+
+            //Testing Purposes
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            
+            // background-image: url(); //For Later
+            //Made a backImgStyling, in-case studioLogo is needed
+            @include studioLogo;
+        }
+
+    }
+
+    //change to max-width later
+    .footerRight
+    {
+        background-color: lightpink;
+
+        // width: 50%;
+        height: 100%;
+
+        .linksContainer
+        {
+            background-color: #f1a20d;
+
+            width: 100%;
+            height: 100%;
+            
+
+            display:flex;
+            justify-content: space-around;
+
+            gap: 20px;
+
+            padding-top: 10px;
+
+            p
+            {
+                margin: 0;
+            }
+            
+            a
+            {
+                //For Later
+                // color: white;
+
+            }
+
+
+            .containerHeader
+            {
+                color: #f1a20d;
+                font-weight: bold;
+
+                border-bottom: 2px solid $jacobColor;
+
+                padding-bottom: 5px;
+                // margin-bottom: 5px;
+            }
+
+            //This could be overarching??
+            .link
+            {
+                display:flex;
+                align-items: center;
+
+                .socialLinkIcon
+                {
+                    width: 30px;
+                    height: 30px;
+
+                    margin-right: 15px;
+
+                    @include backImgStyling;
+                }
+
+            }
+
+            /*
+                socials is a 2:1 with pages & copyright
+                for spacing/gaps for their .links.
+            */
+            .socialsContainer,
+            .pagesContainer,
+            .copyrightContainer
+            {
+                display: flex;
+                flex-direction: column;
+            }
+
+            .socialsContainer,
+            .pagesContainer
+            {
+                max-width: 125px;
+                min-width: 90px;
+
+            }
+
+            .pagesContainer,
+            .copyrightContainer
+            {
+                //Increment this by 5 to be inline with the socials container below
+                gap: 25px;
+            }
+
+            .socialsContainer
+            {
+                background-color: lightblue;
+
+                //Increment this by 5 to be inline with pages & copyrightContainers above.
+                gap: 15px;
+
+            }
+
+            .pagesContainer
+            {
+                background-color: lawngreen;
+
+                // a
+                // {
+                //     margin-bottom: 15px;
+                // }
+            }
+
+            .copyrightContainer
+            {
+                background-color: lemonchiffon;
+            }
+        }
+
+    }
+}
+
+@media (max-width: 1200px) 
+{
+    footer
+    {
+        // justify-content: space-between;
+        // flex-direction: column;
+
+        .footerLeft
+        {
+
+        }
+
+        .footerRight
+        {
+
+        }
+
+
+    }
+}
+
+@media (max-width: 925px)
+{
+    footer
+    {
+        flex-direction: column;
+        
+        padding-left: 25px;
+        padding-right: 25px;
+
+        .footerLeft
+        {
+            justify-content: flex-start;
+        }   
+
+        .footerRight
+        {
+            margin-top: 15px;
+
+            .linksContainer
+            {
+                justify-content: flex-start;
+                gap: 20px;
+            }
+        }
+
+
+    }
+}
+
+@media (max-width: 600px)
+{
+    footer
+    {
+        // justify-content: space-between;
+        // flex-direction: column;
+
+        .footerLeft
+        {
+            justify-content: center;
+        }
+
+        .footerRight
+        {
+            .linksContainer
+            {
+                display: grid;
+                grid-template-columns: repeat(2, max-content);
+                justify-content: space-between;
+
+                .copyrightContainer
+                {
+                    width: 100%;
+
+                    grid-column: 1 / -1;
+                }
+            }
+        }
+
+
+    }
+}
