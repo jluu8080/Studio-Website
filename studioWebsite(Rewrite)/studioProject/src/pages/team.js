@@ -1,54 +1,131 @@
 export default function team()
 {
     return `
-
-      <main>
-        <section class="team">
-          <div class="sectionHeaderContainer center">
-            <p class="sectionHeader">Meet the Team</p>
+      <main class="teamPage">
+        <section class="teamSection center">
+          <div class="sectionHeaderContainer">
+            <p class="sectionHeader center">Meet the Team</p>
           </div>
 
-          <div class="teamCardsContainer">
-            
+          <div class="teamCardsContainer center">
             <div class="teamCard">
               <div class="teamCard_left">
-                <div class="teamCard_IMG"></div>
+                <div class="teamCard_IMG">Photo Coming Soon</div>
               </div>
 
               <div class="teamCard_right">
-
                 <div class="teamCard_content">
-                  <p class="teamCard_memberName"></p>
+                  <p class="teamCard_memberName">Ben Fox</p>
 
-                  <p class="teamCard_role"></p>
+                  <p class="teamCard_role ben_txtColor">President</p>
 
-                  <p class="teamCard_subRoles"></p>
+                  <p class="teamCard_subRoles">Game Designer • Game Writer • Play Tester</p>
 
-                  <p class="teamCard_desc"></p>
+                  <p class="teamCard_desc">Coming Soon...</p>
 
                   <div class="teamCard_socialsContainer">
-                    
+      
                     <div class="teamCard_socialLink">
                       <div class="teamCard_socialLinkIcon"></div>
 
-                      <p class="teamCard_socialLinkName"></p>
+                      <p class="teamCard_socialLinkName">Coming Soon</p>
                     </div>
 
                     <div class="teamCard_socialLink">
                       <div class="teamCard_socialLinkIcon"></div>
 
-                      <p class="teamCard_socialLinkName"></p>
+                      <p class="teamCard_socialLinkName">Coming Soon</p>
                     </div>
 
                     <div class="teamCard_socialLink">
                       <div class="teamCard_socialLinkIcon"></div>
 
-                      <p class="teamCard_socialLinkName"></p>
+                      <p class="teamCard_socialLinkName">Coming Soon</p>
                     </div>
                   </div>
                 </div>
+              </div>
+            </div>
 
+            <div class="cardSeparator"></div>
 
+            <div class="teamCard">
+              <div class="teamCard_left">
+                <div class="teamCard_IMG">Photo Coming Soon</div>
+              </div>
+
+              <div class="teamCard_right">
+                <div class="teamCard_content">
+                  <p class="teamCard_memberName">Jacob Fox</p>
+
+                  <p class="teamCard_role jacob_txtColor">Game Designer</p>
+
+                  <p class="teamCard_subRoles">Game Designer • Game Writer • Play Tester</p>
+
+                  <p class="teamCard_desc">Coming Soon...</p>
+
+                  <div class="teamCard_socialsContainer">
+      
+                    <div class="teamCard_socialLink">
+                      <div class="teamCard_socialLinkIcon"></div>
+
+                      <p class="teamCard_socialLinkName">Coming Soon</p>
+                    </div>
+
+                    <div class="teamCard_socialLink">
+                      <div class="teamCard_socialLinkIcon"></div>
+
+                      <p class="teamCard_socialLinkName">Coming Soon</p>
+                    </div>
+
+                    <div class="teamCard_socialLink">
+                      <div class="teamCard_socialLinkIcon"></div>
+
+                      <p class="teamCard_socialLinkName">Coming Soon</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="cardSeparator"></div>
+
+            <div class="teamCard">
+              <div class="teamCard_left">
+                <div class="teamCard_IMG">Photo Coming Soon</div>
+              </div>
+
+              <div class="teamCard_right">
+                <div class="teamCard_content">
+                  <p class="teamCard_memberName">Julian Banks</p>
+
+                  <p class="teamCard_role julian_txtColor">Game Designer</p>
+
+                  <p class="teamCard_subRoles">Game Writer • Play Tester • Marketer</p>
+
+                  <p class="teamCard_desc">Game designer and writer with a passion for TTRPGs and strategy games.</p>
+
+                  <div class="teamCard_socialsContainer">
+      
+                    <div class="teamCard_socialLink">
+                      <div class="teamCard_socialLinkIcon"></div>
+
+                      <p class="teamCard_socialLinkName">Coming Soon</p>
+                    </div>
+
+                    <div class="teamCard_socialLink">
+                      <div class="teamCard_socialLinkIcon"></div>
+
+                      <p class="teamCard_socialLinkName">Coming Soon</p>
+                    </div>
+
+                    <div class="teamCard_socialLink">
+                      <div class="teamCard_socialLinkIcon"></div>
+
+                      <p class="teamCard_socialLinkName">Coming Soon</p>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>        
@@ -57,10 +134,10 @@ export default function team()
         <div class="sectionSeparatorLine"></div>
 
         <section class="aboutStudioSection">
-          <div class="sectionHeaderContainer center">
+          <div class="sectionHeaderContainer">
             <p class="sectionHeader">Our Game Studio</p>
 
-            <div class="studioLogo"></div>
+            <div class="studioLogo">Studio Logo</div>
           </div>
 
           <div class="sectionContent">

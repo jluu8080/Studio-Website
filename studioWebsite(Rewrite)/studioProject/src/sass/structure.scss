@@ -1,9 +1,21 @@
 @use "variables" as *;
 
+
+//Fonts//
+@font-face {
+    font-family: "poppins-regular";
+    src: url("../assets/fonts/Poppins/Poppins-Regular.ttf");
+}
+
+
+
+//Structure Styling
 * {
  margin: 0;
  padding: 0;
  box-sizing: border-box;
+ font-family: "poppins-regular";
+
 }
 html, body {
  height: 100%
@@ -12,6 +24,7 @@ h1, h2, h3, h4, h5, h6, p {
  margin-bottom: 16px
 }
 
+//Icons
 .twitterIcon
 {
     background-image: url("../assets/icons/instagram_icon.png");
@@ -27,20 +40,11 @@ h1, h2, h3, h4, h5, h6, p {
     background-image: url("../assets/icons/bluesky_icon.png");
 }
 
-a
-{
-    text-decoration: none;
-}
 
+//Member Colors
 .ben_bgColor
 {
     background-color: $benColor;
-
-}
-
-.ben_txtColor
-{
-    color: $benColor;
 }
 
 .jacob_bgColor
@@ -48,14 +52,52 @@ a
     background-color: $jacobColor;
 }
 
-.jacob_txtColor
-{
-    color: $jacobColor;
-}
-
 .julian_bgColor
 {
     background-color: $julianColor;
+}
+
+.orange_bgColor
+{
+    background-color: $orangeColor;
+}
+
+//Member & Msc. Border Colors
+.ben_borderColor
+{
+    border-color: $benColor;
+}
+
+.jacob_borderColor
+{
+    border-color: $jacobColor;
+}
+
+.julian_borderColor
+{
+    border-color: $julianColor;
+}
+
+.orange_borderColor
+{
+    border-color: $orangeColor;
+}
+
+.now_borderColor
+{
+    border-color: #808080;
+}
+
+
+//Member Text Color
+.ben_txtColor
+{
+    color: $benColor;
+}
+
+.jacob_txtColor
+{
+    color: $jacobColor;
 }
 
 .julian_txtColor
@@ -63,10 +105,22 @@ a
     color: $julianColor;
 }
 
+.orange_txtColor
+{
+    color: $orangeColor;
+}
+
+//Element default-styling
+a
+{
+    text-decoration: none;
+}
+
 section
 {
     max-width: 1280px;
-
+    margin:0 auto;
+    
     // margin-top: 20px;
 
     //Gonna move this responsiveness, it's just here for now for easier dev.
@@ -89,12 +143,53 @@ section
 {
     color: #052f5f;
     font-size: 35px;
+    font-weight: bold;
         
+}
+
+.sectionSubTitle
+{
+    color: #052f5f;
+    font-size: 24px;
+    font-weight: bold;
+
+    margin: 0;
+}
+
+.sectionDesc
+{
+    max-width: 74ch;
 }
 
 .center
 {
     margin: 0 auto;
+}
+
+.completedTag
+{   
+    background-color: $julianColor;
+}
+
+.currentMeter
+{
+    width: 75%; //Adjusts the current meter
+
+    background-color: $orangeColor;
+    
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.completedMeter
+{
+    width: 100%;
+
+    background-color: $julianColor;
+    border-radius: 5px;
 }
 
 .line
@@ -103,5 +198,21 @@ section
     height: 5px;
 
     margin:0;
-    background-color: #ffa501;
+    background-color: $orangeColor;
+}
+
+.sectionSeparatorLine
+{
+    max-width: 1280px;
+    min-width: auto;
+    height: 4px;
+
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    
+    margin: 0 auto;
+
+    background-color: $benColor;
+
 }
