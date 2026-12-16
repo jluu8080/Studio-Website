@@ -7,8 +7,8 @@ export default function projects()
     //   <!-- Add-on Section for currentProgressSection -->
     
     return `
-        <main>
-            <section class="currentProgressSection">
+    <main class="projectPage">
+        <section class="currentProgressSection">
             <div class="sectionHeaderContainer">
                 <div class="sectionHeader">
                 <p>Current Project: </p>
@@ -80,63 +80,61 @@ export default function projects()
 
                 <!-- Finished -->
                 <div class="roadMapCard">
-                <p class="roadMapCard_title">Finished</p>
+                    <p class="roadMapCard_title">Finished</p>
 
-                <div class="roadMapCard_content">
-                    <div class="roadMapEntry">
-                    <p class="roadMapEntry_title"></p>
+                    <div class="roadMapCard_content">
+                        <div class="roadMapEntry">
+                            <p class="roadMapEntry_title"></p>
 
-                    <p class="roadMapEntry_desc"></p>
+                            <p class="roadMapEntry_desc"></p>
+                        </div>
                     </div>
-                </div>
                 </div>
 
                 <!-- Now -->
                 <div class="roadMapCard">
-                <p class="roadMapCard_title">Finished</p>
+                    <p class="roadMapCard_title">Now</p>
 
-                <div class="roadMapCard_content">
-                    <div class="roadMapEntry">
-                    <p class="roadMapEntry_title"></p>
+                    <div class="roadMapCard_content">
+                        <div class="roadMapEntry">
+                        <p class="roadMapEntry_title"></p>
 
-                    <p class="roadMapEntry_desc"></p>
+                        <p class="roadMapEntry_desc"></p>
+                        </div>
                     </div>
-                </div>
                 </div>
 
                 <!-- Next -->
                 <div class="roadMapCard">
-                <p class="roadMapCard_title">Finished</p>
+                    <p class="roadMapCard_title">Next</p>
 
-                <div class="roadMapCard_content">
-                    <div class="roadMapEntry">
-                    <p class="roadMapEntry_title"></p>
+                    <div class="roadMapCard_content">
+                        <div class="roadMapEntry">
+                        <p class="roadMapEntry_title"></p>
 
-                    <p class="roadMapEntry_desc"></p>
+                        <p class="roadMapEntry_desc"></p>
+                        </div>
                     </div>
-                </div>
                 </div>
 
                 <!-- Later -->
                 <div class="roadMapCard">
-                <p class="roadMapCard_title">Finished</p>
+                    <p class="roadMapCard_title">Later</p>
 
-                <div class="roadMapCard_content">
-                    <div class="roadMapEntry">
-                    <p class="roadMapEntry_title"></p>
+                    <div class="roadMapCard_content">
+                        <div class="roadMapEntry">
+                        <p class="roadMapEntry_title"></p>
 
-                    <p class="roadMapEntry_desc"></p>
+                        <p class="roadMapEntry_desc"></p>
+                        </div>
                     </div>
                 </div>
-                </div>
-
             </div>
+        </section>
 
-            </section>
+        <div class="sectionSeparatorLine"></div>
 
-            <div class="sectionSeparatorLine"></div>
-
-            <section class="progressUpdatesSection">
+        <section class="progressUpdatesSection">
             <div class="sectionDescContainer">
                 <p class="sectionSubTitle">Progress Updates</p>
                 
@@ -146,18 +144,18 @@ export default function projects()
             <div class="progressUpdatesCardContainer">
 
                 <div class="pogressUpdateCard">
-                <div class="progressUpdateCard_IMG"></div>
+                    <div class="progressUpdateCard_IMG"></div>
 
-                <p class="progressUpdateCard_date"></p>
+                    <p class="progressUpdateCard_date"></p>
 
-                <p class="progressUpdateCard_title"></p>
+                    <p class="progressUpdateCard_title"></p>
 
-                <div class="progressUpdateCard_content">
+                    <div class="progressUpdateCard_content">
 
-                </div>
+                    </div>
                 </div>
             </div>
-            </section>
-        </main>
+        </section>
+    </main>
     `;
 }

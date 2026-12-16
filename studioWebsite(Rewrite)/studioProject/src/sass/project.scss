@@ -1,0 +1,151 @@
+.projectPage
+{
+    .currentProgressSection
+    {
+
+        margin: 0 auto;
+
+
+        .sectionHeaderContainer
+        {
+            .sectionHeader
+            {
+                
+                .projectLogo
+                {
+                    
+                }
+            }
+
+        }
+
+        .sectionDescContainer
+        {
+            .sectionSubTitle
+            {
+
+            }
+
+            .sectionDesc
+            {
+
+            }
+
+        }
+
+        .sectionContent
+        {
+            .sectionSubTitle
+            {
+
+            }
+
+            .progressBarContainer
+            {
+                .progressBarCard
+                {
+                    &_progressBar
+                    {
+
+                    }
+
+                    &_title
+                    {
+
+                    }
+
+                    &_tag
+                    {
+
+                    }
+
+                    &_desc
+                    {
+                        
+                    }
+                }
+            }
+        }
+
+        .roadMapCardContainer
+        {
+            .roadMapCard
+            {
+                &_title
+                {
+
+                }
+
+                &_content
+                {
+                    .roadMapEntry
+                    {
+
+                    }   
+
+                    &_title
+                    {
+
+                    }
+
+                    &_desc
+                    {
+
+                    }
+                }
+            }
+        }
+    }
+
+    .sectionSeparatorLine
+    {
+
+    }
+
+    .progressUpdatesSection
+    {
+        margin: 0 auto;
+
+        .sectionDescContainer
+        {
+
+            .sectionSubTitle
+            {
+
+            }
+
+            .sectionDesc
+            {
+
+            }
+        }
+
+        .progressUpdatesContainer
+        {
+            .progressUpdateCard
+            {
+
+                &_IMG
+                {
+                    
+                }
+
+                &_date
+                {
+
+                }
+
+                &_title
+                {
+
+                }
+
+                &_content
+                {
+                    
+                }
+            }
+        }
+
+    }
+}
